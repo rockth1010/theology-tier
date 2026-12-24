@@ -2,14 +2,14 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Theology Tier | 나의 신학 티어표</title>
+<title>Christian Faith Tier | 나의 기독교 신앙 티어표</title>
 <style>
 :root{--bg:#171719;--panel:#242426;--text:#f4f2f0;--muted:#aaa7a5;--card:#f1efec;--ink:#211f1e}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Noto Sans KR",sans-serif}.wrap{max-width:1100px;margin:auto;padding:24px 18px 48px}.top{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:18px}.eyebrow{font-size:11px;letter-spacing:.18em;color:#b8b4b1;font-weight:700}h1{font-size:clamp(24px,4vw,36px);margin:5px 0 4px}.sub,.poolhead span,.note,.footer{color:var(--muted);font-size:13px}.actions{display:flex;gap:8px;flex-wrap:wrap}.btn{border:1px solid #555256;background:#302f32;color:white;border-radius:9px;padding:10px 14px;font-weight:650;cursor:pointer}.primary{background:#f0eeeb;color:#201f20}.board{background:var(--panel);border:1px solid #39383a;border-radius:15px;overflow:hidden}.tier{display:grid;grid-template-columns:112px 1fr;min-height:105px;border-bottom:5px solid #09090a}.tier:last-child{border:0}.tier-label{display:flex;flex-direction:column;justify-content:center;align-items:center;color:#171515}.tier-label b{font-size:45px;line-height:1}.tier-label small{font-size:11px;font-weight:750;margin-top:6px;text-align:center}.dropzone{display:flex;align-content:flex-start;align-items:flex-start;flex-wrap:wrap;gap:8px;padding:13px;min-height:105px}.over{background:#ffffff18}.S .tier-label,.guide-s{background:#bd5e60}.A .tier-label,.guide-a{background:#dca16f}.B .tier-label,.guide-b{background:#ddca70}.C .tier-label,.guide-c{background:#83c879}.D .tier-label,.guide-d{background:#82a8d1}.Ex .tier-label,.guide-ex{background:#9a82bd}.poolbox{margin-top:18px;border:1px solid #39383a;border-radius:14px;background:#222224;padding:16px}.poolhead{display:flex;justify-content:space-between;gap:12px;margin-bottom:12px}.poolhead h2{font-size:16px;margin:0}.pool{min-height:76px;display:flex;flex-wrap:wrap;gap:9px;padding:10px;border:1px dashed #555256;border-radius:10px}.card{background:var(--card);color:var(--ink);border-radius:8px;padding:10px 13px;text-align:center;font-size:14px;font-weight:700;cursor:grab;user-select:none;touch-action:pan-y}.card.dragging{opacity:.35}.tier-guide{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:16px 2px 4px}.tier-guide>div{display:flex;align-items:center;gap:10px;background:#2b2a2c;border:1px solid #3d3b3e;border-radius:9px;padding:10px}.tier-guide b{display:flex;align-items:center;justify-content:center;flex:0 0 42px;height:42px;border-radius:6px;color:#171515;font-size:18px}.tier-guide span{display:flex;flex-direction:column;gap:3px}.tier-guide strong{font-size:13px}.tier-guide small{font-size:11px;line-height:1.45;color:var(--muted)}.note{font-size:12px;line-height:1.65;margin:12px 2px 0}.footer{display:flex;justify-content:space-between;margin-top:14px;font-size:12px}.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#f4f1ed;color:#201f20;padding:10px 16px;border-radius:99px;opacity:0;pointer-events:none}.toast.show{opacity:1}@media(max-width:600px){.tier-guide{grid-template-columns:1fr}.top{display:block}.actions{margin-top:13px}.btn{flex:1}.tier{grid-template-columns:75px 1fr;min-height:95px}.tier-label b{font-size:36px}.tier-label small{font-size:9px}.dropzone{padding:9px;gap:6px;min-height:95px}.card{padding:9px 10px;font-size:12px}.footer{flex-direction:column}}
 </style></head>
 <body><div class="wrap">
-<header class="top"><div><div class="eyebrow">CHRISTIAN DOCTRINE TIER LIST</div><h1>나의 신학 티어표</h1><div class="sub">내가 생각하는 교리별 중요도</div></div><div class="actions"><button class="btn" id="reset">초기화</button><button class="btn primary" id="save">PNG 이미지 저장</button></div></header>
-<main class="board" id="board" aria-label="교리 티어표">
+<header class="top"><div><div class="eyebrow">CHRISTIAN FAITH TIER LIST</div><h1>나의 기독교 신앙 티어표</h1><div class="sub">내가 생각하는 신앙 요소별 중요도</div></div><div class="actions"><button class="btn" id="reset">초기화</button><button class="btn primary" id="save">PNG 이미지 저장</button></div></header>
+<main class="board" id="board" aria-label="기독교 신앙 요소 티어표">
 <section class="tier S" data-tier="S"><div class="tier-label"><b>S</b><small>절대적 핵심</small></div><div class="dropzone" data-drop="S"></div></section>
 <section class="tier A" data-tier="A"><div class="tier-label"><b>A</b><small>매우 중요</small></div><div class="dropzone" data-drop="A"></div></section>
 <section class="tier B" data-tier="B"><div class="tier-label"><b>B</b><small>중요</small></div><div class="dropzone" data-drop="B"></div></section>
@@ -17,46 +17,46 @@
 <section class="tier D" data-tier="D"><div class="tier-label"><b>D</b><small>비본질적</small></div><div class="dropzone" data-drop="D"></div></section>
 <section class="tier Ex" data-tier="Ex"><div class="tier-label"><b>Ex</b><small>변질·왜곡</small></div><div class="dropzone" data-drop="Ex"></div></section>
 </main>
-<section class="poolbox"><div class="poolhead"><h2>교리 카드 보관함</h2><span>카드를 드래그해 티어에 놓으세요</span></div><div class="pool" id="pool" data-drop="pool">
-<div class="card" draggable="true" tabindex="0" data-id="c0">삼위일체</div>
+<section class="poolbox"><div class="poolhead"><h2>신앙 요소 카드 보관함</h2><span>카드를 드래그해 티어에 놓으세요</span></div><div class="pool" id="pool" data-drop="pool">
+<div class="card" draggable="true" tabindex="0" data-id="c0">하나님에 대한 믿음</div>
 <div class="card" draggable="true" tabindex="0" data-id="c1">예수 그리스도</div>
-<div class="card" draggable="true" tabindex="0" data-id="c2">예수의 부활</div>
-<div class="card" draggable="true" tabindex="0" data-id="c3">성경의 권위</div>
-<div class="card" draggable="true" tabindex="0" data-id="c4">교회 전통</div>
-<div class="card" draggable="true" tabindex="0" data-id="c5">창조와 진화</div>
-<div class="card" draggable="true" tabindex="0" data-id="c6">원죄와 인간의 타락</div>
-<div class="card" draggable="true" tabindex="0" data-id="c7">자유의지와 예정</div>
-<div class="card" draggable="true" tabindex="0" data-id="c8">구원과 칭의</div>
-<div class="card" draggable="true" tabindex="0" data-id="c9">성화와 구원의 견인</div>
-<div class="card" draggable="true" tabindex="0" data-id="c10">성령과 은사</div>
-<div class="card" draggable="true" tabindex="0" data-id="c11">세례</div>
-<div class="card" draggable="true" tabindex="0" data-id="c12">성찬</div>
-<div class="card" draggable="true" tabindex="0" data-id="c13">교회의 권위</div>
-<div class="card" draggable="true" tabindex="0" data-id="c14">마리아</div>
-<div class="card" draggable="true" tabindex="0" data-id="c15">성인과 성상</div>
-<div class="card" draggable="true" tabindex="0" data-id="c16">예배와 전례</div>
-<div class="card" draggable="true" tabindex="0" data-id="c17">천국과 지옥</div>
-<div class="card" draggable="true" tabindex="0" data-id="c18">종말과 재림</div>
-<div class="card" draggable="true" tabindex="0" data-id="c19">구원의 범위</div>
-<div class="card" draggable="true" tabindex="0" data-id="c20">사도신경</div>
-<div class="card" draggable="true" tabindex="0" data-id="c21">니케아-콘스탄티노폴리스 신경</div>
-<div class="card" draggable="true" tabindex="0" data-id="c22">성육신과 동정녀 탄생</div>
-<div class="card" draggable="true" tabindex="0" data-id="c23">십자가 속죄론</div>
-<div class="card" draggable="true" tabindex="0" data-id="c24">성령의 발출</div>
-<div class="card" draggable="true" tabindex="0" data-id="c25">성경 정경과 외경</div>
-<div class="card" draggable="true" tabindex="0" data-id="c26">연옥</div>
-<div class="card" draggable="true" tabindex="0" data-id="c27">무염시태와 성모승천</div>
-<div class="card" draggable="true" tabindex="0" data-id="c28">교황 수위권과 무류성</div>
-<div class="card" draggable="true" tabindex="0" data-id="c29">교회의 표지와 사도성</div>
+<div class="card" draggable="true" tabindex="0" data-id="c2">성령</div>
+<div class="card" draggable="true" tabindex="0" data-id="c3">성경</div>
+<div class="card" draggable="true" tabindex="0" data-id="c4">기도</div>
+<div class="card" draggable="true" tabindex="0" data-id="c5">구원과 영생</div>
+<div class="card" draggable="true" tabindex="0" data-id="c6">예배와 미사</div>
+<div class="card" draggable="true" tabindex="0" data-id="c7">세례</div>
+<div class="card" draggable="true" tabindex="0" data-id="c8">성찬과 성체성사</div>
+<div class="card" draggable="true" tabindex="0" data-id="c9">찬양과 성가</div>
+<div class="card" draggable="true" tabindex="0" data-id="c10">교회음악</div>
+<div class="card" draggable="true" tabindex="0" data-id="c11">교회력과 절기</div>
+<div class="card" draggable="true" tabindex="0" data-id="c12">헌금과 봉헌</div>
+<div class="card" draggable="true" tabindex="0" data-id="c13">십일조</div>
+<div class="card" draggable="true" tabindex="0" data-id="c14">금식</div>
+<div class="card" draggable="true" tabindex="0" data-id="c15">자선과 구제</div>
+<div class="card" draggable="true" tabindex="0" data-id="c16">선교와 전도</div>
+<div class="card" draggable="true" tabindex="0" data-id="c17">용서와 화해</div>
+<div class="card" draggable="true" tabindex="0" data-id="c18">교회와 성당</div>
+<div class="card" draggable="true" tabindex="0" data-id="c19">성직자와 목회자</div>
+<div class="card" draggable="true" tabindex="0" data-id="c20">수도생활</div>
+<div class="card" draggable="true" tabindex="0" data-id="c21">성인 공경</div>
+<div class="card" draggable="true" tabindex="0" data-id="c22">성화와 성상</div>
+<div class="card" draggable="true" tabindex="0" data-id="c23">교회 전통</div>
+<div class="card" draggable="true" tabindex="0" data-id="c24">이웃 사랑</div>
+<div class="card" draggable="true" tabindex="0" data-id="c25">생명 존중</div>
+<div class="card" draggable="true" tabindex="0" data-id="c26">결혼과 가정</div>
+<div class="card" draggable="true" tabindex="0" data-id="c27">사회적 책임</div>
+<div class="card" draggable="true" tabindex="0" data-id="c28">종교와 과학</div>
+<div class="card" draggable="true" tabindex="0" data-id="c29">죽음과 사후세계</div>
 </div><div class="tier-guide">
-<div><b class="guide-s">S</b><span><strong>절대적 핵심</strong><small>이것이 부정되면 기독교 신앙의 근본이 흔들린다고 생각하는 교리</small></span></div>
-<div><b class="guide-a">A</b><span><strong>매우 중요</strong><small>기독교 신앙의 중요한 토대라고 생각하는 교리</small></span></div>
-<div><b class="guide-b">B</b><span><strong>중요</strong><small>신앙과 신학에서 중요하게 다루지만, 핵심 교리와는 구분할 수 있는 항목</small></span></div>
-<div><b class="guide-c">C</b><span><strong>부차적</strong><small>교파와 신학적 해석에 따라 차이가 있을 수 있는 항목</small></span></div>
-<div><b class="guide-d">D</b><span><strong>비본질적</strong><small>신앙의 핵심과 직접적인 관련성이 비교적 낮다고 생각하는 항목</small></span></div>
-<div><b class="guide-ex">Ex</b><span><strong>변질·왜곡</strong><small>교리 자체가 아니라, 특정 가르침이나 실천이 본래 의미에서 벗어나 잘못 사용된다고 판단하는 경우</small></span></div>
-</div><p class="note">※ S~D는 개인이 생각하는 교리의 중요도를 나타냅니다. Ex는 중요도 순위가 아닌 별도의 평가 영역입니다. 모든 카드를 반드시 배치할 필요는 없습니다.</p></section>
-<div class="footer"><span>THEOLOGY TIER · 개인의 신학적 관점 기록</span><span id="count">배치 0 / 30</span></div></div><div class="toast" id="toast">이미지를 저장했어요.</div>
+<div><b class="guide-s">S</b><span><strong>절대적 핵심</strong><small>내 신앙에서 가장 근본적이고 중요하다고 생각하는 요소</small></span></div>
+<div><b class="guide-a">A</b><span><strong>매우 중요</strong><small>신앙생활에서 매우 중요하다고 생각하는 요소</small></span></div>
+<div><b class="guide-b">B</b><span><strong>중요</strong><small>중요하지만 개인의 상황과 전통에 따라 실천이 달라질 수 있는 요소</small></span></div>
+<div><b class="guide-c">C</b><span><strong>부차적</strong><small>있으면 의미 있지만 반드시 같은 방식으로 실천하지는 않는 요소</small></span></div>
+<div><b class="guide-d">D</b><span><strong>비본질적</strong><small>개인적으로 중요도가 상대적으로 낮다고 생각하는 요소</small></span></div>
+<div><b class="guide-ex">Ex</b><span><strong>변질·왜곡</strong><small>특정 신앙 요소 자체가 아니라, 그것이 본래 취지에서 벗어나 왜곡되거나 강요되는 경우</small></span></div>
+</div><p class="note">※ 이 티어표는 특정 교파의 정답을 정하는 도구가 아니라, 기독교 신앙의 여러 요소에 대한 개인의 관점을 정리하는 도구입니다. 전통마다 의미와 실천 방식이 다를 수 있으며, Ex는 신앙 요소 자체가 아닌 왜곡된 가르침이나 실천을 평가하는 별도 영역입니다. 모든 카드를 반드시 배치할 필요는 없습니다.</p></section>
+<div class="footer"><span>CHRISTIAN FAITH TIER · 개인의 신앙적 관점 기록</span><span id="count">배치 0 / 30</span></div></div><div class="toast" id="toast">이미지를 저장했어요.</div>
 <script>
 const pool=document.getElementById('pool'),board=document.getElementById('board');let dragged=null;
 function count(){document.getElementById('count').textContent='배치 '+board.querySelectorAll('.card').length+' / 30'}
@@ -64,5 +64,5 @@ document.querySelectorAll('.card').forEach(c=>{c.addEventListener('dragstart',e=
 document.querySelectorAll('[data-drop]').forEach(z=>{z.addEventListener('dragover',e=>{e.preventDefault();z.classList.add('over')});z.addEventListener('dragleave',()=>z.classList.remove('over'));z.addEventListener('drop',e=>{e.preventDefault();z.classList.remove('over');if(dragged)z.appendChild(dragged);count()})});
 document.getElementById('reset').onclick=()=>{if(confirm('모든 카드를 보관함으로 되돌릴까요?')){[...board.querySelectorAll('.card')].forEach(c=>pool.appendChild(c));count()}};
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-document.getElementById('save').onclick=()=>{const rows=[...board.querySelectorAll('.tier')],W=1200,L=190,H=150,P=28,C={S:'#bd5e60',A:'#dca16f',B:'#ddca70',C:'#83c879',D:'#82a8d1',Ex:'#9a82bd'};let h=P*2+48+rows.length*H,s='<svg xmlns="http://www.w3.org/2000/svg" width="'+W+'" height="'+h+'" viewBox="0 0 '+W+' '+h+'"><rect width="100%" height="100%" fill="#242224"/><text x="'+P+'" y="42" fill="#fff" font-size="24" font-weight="700">MY THEOLOGY TIER</text><text x="'+P+'" y="68" fill="#aaa" font-size="13">내가 생각하는 교리별 중요도</text>';rows.forEach((r,i)=>{let y=P+48+i*H,t=r.dataset.tier,label=r.querySelector('small').textContent;s+='<rect x="'+P+'" y="'+y+'" width="'+(W-2*P)+'" height="'+(H-5)+'" fill="#29282a"/><rect x="'+P+'" y="'+y+'" width="'+L+'" height="'+(H-5)+'" fill="'+C[t]+'"/><text x="'+(P+L/2)+'" y="'+(y+65)+'" text-anchor="middle" fill="#171515" font-size="52" font-weight="700">'+t+'</text><text x="'+(P+L/2)+'" y="'+(y+94)+'" text-anchor="middle" fill="#171515" font-size="15" font-weight="700">'+esc(label)+'</text>';let x=P+L+22,cy=y+28;[...r.querySelectorAll('.card')].forEach(c=>{let w=Math.max(100,c.textContent.length*17+30);if(x+w>W-P-12){x=P+L+22;cy+=52}s+='<rect x="'+x+'" y="'+cy+'" width="'+w+'" height="38" rx="7" fill="#f1efec"/><text x="'+(x+w/2)+'" y="'+(cy+25)+'" text-anchor="middle" fill="#211f1e" font-size="16" font-weight="700">'+esc(c.textContent)+'</text>';x+=w+10});s+='<line x1="'+P+'" y1="'+(y+H-5)+'" x2="'+(W-P)+'" y2="'+(y+H-5)+'" stroke="#09090a" stroke-width="5"/>'});s+='</svg>';let u=URL.createObjectURL(new Blob([s],{type:'image/svg+xml'})),im=new Image();im.onload=()=>{let cv=document.createElement('canvas');cv.width=W*2;cv.height=h*2;let x=cv.getContext('2d');x.scale(2,2);x.drawImage(im,0,0);URL.revokeObjectURL(u);cv.toBlob(b=>{let a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='my-theology-tier.png';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);document.getElementById('toast').classList.add('show');setTimeout(()=>document.getElementById('toast').classList.remove('show'),1800)},'image/png')};im.src=u};count();
+document.getElementById('save').onclick=()=>{const rows=[...board.querySelectorAll('.tier')],W=1200,L=190,H=150,P=28,C={S:'#bd5e60',A:'#dca16f',B:'#ddca70',C:'#83c879',D:'#82a8d1',Ex:'#9a82bd'};let h=P*2+48+rows.length*H,s='<svg xmlns="http://www.w3.org/2000/svg" width="'+W+'" height="'+h+'" viewBox="0 0 '+W+' '+h+'"><rect width="100%" height="100%" fill="#242224"/><text x="'+P+'" y="42" fill="#fff" font-size="24" font-weight="700">MY CHRISTIAN FAITH TIER</text><text x="'+P+'" y="68" fill="#aaa" font-size="13">내가 생각하는 신앙 요소별 중요도</text>';rows.forEach((r,i)=>{let y=P+48+i*H,t=r.dataset.tier,label=r.querySelector('small').textContent;s+='<rect x="'+P+'" y="'+y+'" width="'+(W-2*P)+'" height="'+(H-5)+'" fill="#29282a"/><rect x="'+P+'" y="'+y+'" width="'+L+'" height="'+(H-5)+'" fill="'+C[t]+'"/><text x="'+(P+L/2)+'" y="'+(y+65)+'" text-anchor="middle" fill="#171515" font-size="52" font-weight="700">'+t+'</text><text x="'+(P+L/2)+'" y="'+(y+94)+'" text-anchor="middle" fill="#171515" font-size="15" font-weight="700">'+esc(label)+'</text>';let x=P+L+22,cy=y+28;[...r.querySelectorAll('.card')].forEach(c=>{let w=Math.max(100,c.textContent.length*17+30);if(x+w>W-P-12){x=P+L+22;cy+=52}s+='<rect x="'+x+'" y="'+cy+'" width="'+w+'" height="38" rx="7" fill="#f1efec"/><text x="'+(x+w/2)+'" y="'+(cy+25)+'" text-anchor="middle" fill="#211f1e" font-size="16" font-weight="700">'+esc(c.textContent)+'</text>';x+=w+10});s+='<line x1="'+P+'" y1="'+(y+H-5)+'" x2="'+(W-P)+'" y2="'+(y+H-5)+'" stroke="#09090a" stroke-width="5"/>'});s+='</svg>';let u=URL.createObjectURL(new Blob([s],{type:'image/svg+xml'})),im=new Image();im.onload=()=>{let cv=document.createElement('canvas');cv.width=W*2;cv.height=h*2;let x=cv.getContext('2d');x.scale(2,2);x.drawImage(im,0,0);URL.revokeObjectURL(u);cv.toBlob(b=>{let a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='my-theology-tier.png';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);document.getElementById('toast').classList.add('show');setTimeout(()=>document.getElementById('toast').classList.remove('show'),1800)},'image/png')};im.src=u};count();
 </script></body></html>
