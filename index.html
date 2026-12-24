@@ -144,6 +144,9 @@ document.querySelectorAll('[data-drop]').forEach(z=>{
  z.addEventListener('drop',e=>{e.preventDefault();z.classList.remove('over');if(dragged)moveCard(dragged,z)});
  z.addEventListener('click',e=>{if(selectedCard&&!e.target.closest('.card'))moveCard(selectedCard,z)});
 });
+document.querySelectorAll('.tier').forEach(r=>{
+ r.addEventListener('click',e=>{if(selectedCard&&!e.target.closest('.card'))moveCard(selectedCard,r.querySelector('.dropzone'))});
+});
 document.getElementById('reset').onclick=()=>{if(confirm('모든 카드를 보관함으로 되돌릴까요?')){clearSelection();[...board.querySelectorAll('.card')].forEach(c=>pool.appendChild(c));count()}};
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 document.getElementById('save').onclick=()=>{
